@@ -31,7 +31,9 @@ class ProfileCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     const String userName = 'Nguyễn Trần Vũ Khang';
-    const String userRole = 'Sinh viên Công nghệ thông tin';
+    const String facultyName = 'Khoa Công nghệ và Kỹ Thuật';
+    const String studentId = 'MSSV: 0024416566';
+    const String universityName = 'Trường Đại học Đồng Tháp';
     const String avatarUrl =
         'https://avatars.githubusercontent.com/u/290560984?v=4&size=400';
 
@@ -72,9 +74,25 @@ class ProfileCard extends StatelessWidget {
             ),
             const SizedBox(height: 8),
             Text(
-              userRole,
+              studentId,
               style: TextStyle(
                 fontSize: 15,
+                color: Colors.grey[600],
+              ),
+            ),
+            const SizedBox(height: 6),
+            Text(
+              facultyName,
+              style: TextStyle(
+                fontSize: 14,
+                color: Colors.grey[600],
+              ),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              universityName,
+              style: TextStyle(
+                fontSize: 14,
                 color: Colors.grey[600],
               ),
             ),
